@@ -1,0 +1,7 @@
+{
+  "name": "BuySheet Pro",
+  "description": "A mobile-first web app to create buying sheets (BuySheets) with product details and images, directly integrated with your Google Drive and Google Sheets.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
